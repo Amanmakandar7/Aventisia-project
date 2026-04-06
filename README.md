@@ -7,7 +7,7 @@ This project demonstrates clean UI development, component-based architecture, an
 
 ## Preview
 
-![App Screenshot](./public/Screenshot 1.png)
+![App Screenshot](./public/Screenshot%201.png)
 ![App Screenshot](./public/Screenshot 2.png)
 ---
 
